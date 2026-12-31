@@ -19,7 +19,7 @@
 - [برنامج Claude للكمبيوتر](https://claude.com/download)، وتسجّل دخولك فيه.
 
 ## التركيب
-1. [نزّل ملف Taqni-BI.mcpb](https://github.com/hhamoud211-spec/taqni-bi/releases/latest/download/Taqni-BI.mcpb).
+1. [نزّل ملف Taqni-BI.mcpb](https://github.com/hhamoud211-spec/taqni-bi/raw/main/download/Taqni-BI.mcpb).
 2. افتح برنامج Claude، وادخل **Settings** ثم **Extensions**. إذا ما لقيتها، ادخل **Desktop app** واضغط **Manage** جنب Extensions.
 3. اضغط **Advanced settings** ثم **Install extension**، واختر الملف واضغط **Install**. يطلع لك تنبيه أحمر إن Anthropic ما تحققت من المطوّر، فركّب الملف بس إذا تثق بالمكان اللي نزّلته منه.
 4. افتح محادثة جديدة واكتب: **أبي تقرير Power BI من ملف المبيعات اللي في التحميلات**.
@@ -42,6 +42,6 @@
 
 ---
 
-**English:** [download](https://github.com/hhamoud211-spec/taqni-bi/releases/latest/download/Taqni-BI.mcpb). A Claude Desktop extension that turns an Excel or CSV file into a Power BI report and compares every number with the file. Built with Claude, and with Microsoft's [Power BI Authoring MCP server](https://github.com/microsoft/powerbi-modeling-mcp), which is downloaded from npm after you accept its terms. Independent project, not made or endorsed by Microsoft or Anthropic. MIT license.
+**English:** [download](https://github.com/hhamoud211-spec/taqni-bi/raw/main/download/Taqni-BI.mcpb). A Claude Desktop extension that turns an Excel or CSV file into a Power BI report and compares every number with the file. Built with Claude, and with Microsoft's [Power BI Authoring MCP server](https://github.com/microsoft/powerbi-modeling-mcp), which is downloaded from npm after you accept its terms. Independent project, not made or endorsed by Microsoft or Anthropic. MIT license.
 
 Build: `npm install && npm run build`. Test: `npm test`.
