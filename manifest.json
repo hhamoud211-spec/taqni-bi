@@ -1,0 +1,27 @@
+{
+  "manifest_version": "0.3",
+  "name": "taqni-bi",
+  "display_name": "Taqni BI",
+  "version": "0.1.0",
+  "description": "Turns an Excel file into a checked Power BI report, in Arabic or English.",
+  "long_description": "Give Claude an Excel or CSV file and it finds data problems, builds a Power BI report, opens it in Power BI Desktop, and compares every number with the file. It can also explain and change a report that is already open.\n\nNeeds Windows and the free Power BI Desktop. The first time it works inside Power BI, it asks you to accept Microsoft's terms and downloads Microsoft's free Power BI Authoring MCP server.\n\nThis is an independent project. It is not made or endorsed by Microsoft or Anthropic.",
+  "author": { "name": "Hamoud AlSaad" },
+  "icon": "icon.png",
+  "server": { "type": "node", "entry_point": "server/index.mjs", "mcp_config": { "command": "node", "args": ["${__dirname}/server/index.mjs"], "env": { "TAQNI_OUTPUT": "${user_config.output_folder}" } } },
+  "tools": [
+    { "name": "find_files", "description": "Lists the newest Excel and CSV files" },
+    { "name": "inspect_file", "description": "Finds data problems and suggests a report" },
+    { "name": "build_report", "description": "Creates the Power BI report files" },
+    { "name": "open_report", "description": "Opens the report in Power BI Desktop" },
+    { "name": "check_report", "description": "Loads the data and compares every number with the file" },
+    { "name": "describe_report", "description": "Describes a report that is open" },
+    { "name": "run_query", "description": "Answers questions from the open report" },
+    { "name": "set_measure", "description": "Adds or changes a measure in the open report" },
+    { "name": "accept_microsoft_terms", "description": "Records that you accept Microsoft's terms" }
+  ],
+  "keywords": ["power bi", "excel", "report", "arabic"],
+  "license": "MIT",
+  "privacy_policies": ["https://go.microsoft.com/fwlink/?linkid=521839"],
+  "compatibility": { "platforms": ["win32"], "runtimes": { "node": ">=18.0.0" } },
+  "user_config": { "output_folder": { "type": "directory", "title": "مجلد حفظ التقارير (Reports folder)", "description": "New reports are saved in a Taqni BI folder here.", "default": "${DOCUMENTS}", "required": false } }
+}
