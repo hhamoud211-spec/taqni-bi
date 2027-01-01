@@ -1,3 +1,5 @@
+**[English guide](README.en.md)** | العربية
+
 <div dir="rtl">
 
 # Taqni BI
@@ -42,6 +44,6 @@
 
 ---
 
-**English:** [download](https://github.com/hhamoud211-spec/taqni-bi/raw/main/download/Taqni-BI.mcpb). A Claude Desktop extension that turns an Excel or CSV file into a Power BI report and compares every number with the file. Built with Claude, and with Microsoft's [Power BI Authoring MCP server](https://github.com/microsoft/powerbi-modeling-mcp), which is downloaded from npm after you accept its terms. Independent project, not made or endorsed by Microsoft or Anthropic. MIT license.
+**English:** [full guide](README.en.md), [download](https://github.com/hhamoud211-spec/taqni-bi/raw/main/download/Taqni-BI.mcpb). A Claude Desktop extension that turns an Excel or CSV file into a Power BI report and compares every number with the file. Built with Claude, and with Microsoft's [Power BI Authoring MCP server](https://github.com/microsoft/powerbi-modeling-mcp), which is downloaded from npm after you accept its terms. Independent project, not made or endorsed by Microsoft or Anthropic. MIT license.
 
 Build: `npm install && npm run build`. Test: `npm test`.
